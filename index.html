@@ -1,0 +1,256 @@
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ex Relationships Timeline</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f0f0f0;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        h1 {
+            text-align: center;
+            padding: 20px;
+            background-color: #333;
+            color: white;
+            margin: 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        th {
+            background-color: #f8f8f8;
+            font-weight: bold;
+        }
+
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+
+        .ex-cell {
+            cursor: pointer;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+
+        .ex-cell:hover {
+            transform: scale(1.02);
+        }
+
+        .image-container {
+            display: none;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-color: rgba(255,255,255,0.95);
+            z-index: 10;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            padding: 20px;
+        }
+
+        .ex-image {
+            max-width: 300px;
+            max-height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: filter 2s ease, box-shadow 2s ease;
+        }
+
+        .close-btn {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: #333;
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 30px;
+            height: 30px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        @keyframes hueShift {
+            0% { filter: hue-rotate(0deg) saturate(100%); }
+            25% { filter: hue-rotate(90deg) saturate(150%); }
+            50% { filter: hue-rotate(180deg) saturate(200%); }
+            75% { filter: hue-rotate(270deg) saturate(150%); }
+            100% { filter: hue-rotate(360deg) saturate(100%); }
+        }
+
+        @keyframes glowEffect {
+            0%, 100% { box-shadow: 0 0 10px rgba(255,0,0,0.5); }
+            25% { box-shadow: 0 0 20px rgba(0,255,0,0.5); }
+            50% { box-shadow: 0 0 30px rgba(0,0,255,0.5); }
+            75% { box-shadow: 0 0 20px rgba(255,0,255,0.5); }
+        }
+
+        .animate-hue {
+            animation: hueShift 2s ease infinite;
+        }
+
+        .animate-glow {
+            animation: glowEffect 2s ease infinite;
+        }
+
+        .voice-indicator {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 5px 10px;
+            background-color: #4CAF50;
+            color: white;
+            border-radius: 15px;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Timeline ng mga Ex Relationships</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>No.</th>
+                    <th>Pangalan</th>
+                    <th>Taon at Situasyon</th>
+                    <th>Detalye</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>Grade 9 Ex</td>
+                    <td>Senior High Grade 12</td>
+                    <td class="ex-cell">Self love muna siya kaya immature nakagraduate kahit ako ginamit ko lang sya pero hindi ko na sya mahal kaagad kasi hanggang crush/puppy love lang ang kinaya nya ibigay once na makagraduate sya dapat may third party nayan iwan si ex hanap ako iba.</td>
+                    <td>Broke up</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>College LPU Ex</td>
+                    <td>3rd Year College</td>
+                    <td class="ex-cell">Sinabi niya self love muna sya kaya immature nakagraduate kahit ako ginamit ko lang sya pero hindi ko na sya mahal kaagad kasi hanggang crush/puppy love lang ang kinaya nya ibigay once na makagraduate sya dapat may third party nayan iwan si ex hanap ako iba.</td>
+                    <td>Broke up</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>Intramuros Ex</td>
+                    <td>May Boyfriend Pa</td>
+                    <td class="ex-cell">Sinabi ako I love you kahit may boyfriend na yung naging ex nya then nakipagbreak sya sakin sino ba mahal ko si third party ba o ex ko kung hindi pakong nakakamove on hanap ako iba iwan si ex hanap ako iba!!!</td>
+                    <td>Broke up</td>
+                </tr>
+                <tr>
+                    <td>4</td>
+                    <td>Lavandera Ex</td>
+                    <td>Nasa PLM Nursing</td>
+                    <td class="ex-cell">Sinabi ko mahal ko sya kahit minadali bawal talaga kasi nasa PLM sya nag-aral nursing delikado 50/50 hindi ko sya mahal hindi pako nakakamove on sa ex ko since 9 years ago then 7th ex ko yung binigay ko yung whiskey ng Alfonso nagsabi ako ng I love you hindi pako nakakamove on kayna ex then sinarado kaagad ang pintu ng hindi ko alam take note may third party na dapat yan isa isa nakakasawa diba...</td>
+                    <td>Broke up</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>Freedom Wall Ex</td>
+                    <td>May Boyfriend Palagi</td>
+                    <td class="ex-cell">Nabully ako sa freedom wall kasi walang kami kasi may boyfriend palagi yun walang forever sa kanya utak mapurol bistoh 50/50 may mas better pa naman hanggang sa nakamove on nako mabilis sa a axis nung matagpuan ko na yung bigamy 9th ex na z-axis sa party nung 4th year 2nd sem na syang huling pag-ibig na letrang znabisto dahil alam na crush ko sya kahit hindi pa sya ready kakamove on ko lang sa monogamy na 1st ex bipolar pati ba naman bisexual may girlfriend at boyfriend yung lesbian.</td>
+                    <td>Broke up</td>
+                </tr>
+                <tr>
+                    <td>6</td>
+                    <td>Z-Axis Ex</td>
+                    <td>4th Year 2nd Sem</td>
+                    <td class="ex-cell">Dito nakamove on nako kapag utak ang problema mangalahati sya kaya yokko sa babaeeng hindi ready kung mahal ka talaga sa bago edi polygamy era nako ng dahil sa aking 2 exes kaya ako may thyroid cancer pero pagsapit sa age 30 dapat 100 polygamy girlfriends na para yung timpla ng relasyon matibay so it means marami akong exes noon pero hindi ako nakamove on pero si z-axis kaya lan counted 2 exes ko na monogamy-bigamy tapos yung pangatlo polygamy lahat nayan legit!!!!</td>
+                    <td>Current Status</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const exCells = document.querySelectorAll('.ex-cell');
+            
+            exCells.forEach(cell => {
+                cell.addEventListener('click', function(e) {
+                    e.stopPropagation();
+                    
+                    // Remove existing image containers
+                    const existingContainer = document.querySelector('.image-container');
+                    if (existingContainer) {
+                        existingContainer.remove();
+                    }
+                    
+                    // Create new image container
+                    const container = document.createElement('div');
+                    container.className = 'image-container';
+                    
+                    // Create close button
+                    const closeBtn = document.createElement('button');
+                    closeBtn.className = 'close-btn';
+                    closeBtn.innerHTML = '×';
+                    closeBtn.onclick = () => container.remove();
+                    container.appendChild(closeBtn);
+                    
+                    // Create image element
+                    const img = document.createElement('img');
+                    img.src = `https://picsum.photos/seed/${Math.random().toString(36).substring(7)}/400/250.jpg`;
+                    img.alt = 'Ex Relationship Image';
+                    img.className = 'ex-image';
+                    container.appendChild(img);
+                    
+                    // Create voice indicator
+                    const voiceIndicator = document.createElement('div');
+                    voiceIndicator.className = 'voice-indicator';
+                    voiceIndicator.textContent = 'AI Voice Playing...';
+                    container.appendChild(voiceIndicator);
+                    
+                    // Add animation classes
+                    setTimeout(() => {
+                        img.classList.add('animate-hue');
+                        container.classList.add('animate-glow');
+                        
+                        // Simulate voice playback
+                        speakText(cell.textContent);
+                    }, 100);
+                    
+                    // Add to body
+                    document.body.appendChild(container);
+                });
+            });
+            
+            function speakText(text) {
+                // In a real implementation, this would use Web Speech API
+                console.log("Playing AI voice for:", text);
+                
+                // Simulate voice playback by logging
+                setTimeout(() => {
+                    console.log("Voice playback complete");
+                }, 5000);
+            }
+        });
+    </script>
+</body>
+</html>
